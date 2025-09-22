@@ -1,0 +1,32 @@
+# Ignore Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+venv/
+.env
+.envrc
+
+# Ignore OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ignore IDE/editor folders
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ignore log files
+*.log
+
+# Ignore requirements file (if you want to keep it ignored)
+# requirements.txt
+
+# Ignore verilog_src and model folders
+verilog_src/
+model/
